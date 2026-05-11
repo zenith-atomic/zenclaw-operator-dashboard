@@ -1,0 +1,41 @@
+.sidebar {
+  width: 200px;
+  flex-shrink: 0;
+  background: var(--color-surface);
+  border-right: 1px solid var(--color-border);
+  display: flex;
+  flex-direction: column;
+  padding: 16px 0;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px 24px;
+}
+
+.brandIcon { font-size: 20px; color: var(--color-accent); }
+.brandName { font-size: 15px; font-weight: 600; color: var(--color-text-primary); }
+
+.nav { flex: 1; display: flex; flex-direction: column; gap: 2px; padding: 0 8px; }
+
+.navItem {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  border-radius: var(--radius-md);
+  color: var(--color-text-secondary);
+  font-size: 13px;
+  transition: background 0.15s, color 0.15s;
+}
+
+.navItem:hover { background: rgba(255,255,255,0.05); color: var(--color-text-primary); }
+.navItem.active { background: var(--color-accent); color: #fff; }
+
+.navIcon { font-size: 14px; }
+.navLabel {}
+
+.footer { padding: 12px 16px; }
+.version { font-size: 11px; color: var(--color-text-secondary); }

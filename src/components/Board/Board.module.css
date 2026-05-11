@@ -1,0 +1,65 @@
+.board {
+  display: flex;
+  gap: 12px;
+  overflow-x: auto;
+  padding-bottom: 8px;
+  min-height: 400px;
+}
+
+.column {
+  flex: 1;
+  min-width: 220px;
+  max-width: 280px;
+  display: flex;
+  flex-direction: column;
+  background: var(--color-surface);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-border);
+}
+
+.columnHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 14px;
+  border-top: 3px solid;
+  border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+  background: rgba(255,255,255,0.03);
+}
+
+.columnTitle { font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; color: var(--color-text-secondary); }
+.columnCount { font-size: 12px; background: var(--color-border); color: var(--color-text-secondary); padding: 1px 7px; border-radius: 10px; }
+
+.columnBody { flex: 1; padding: 8px; display: flex; flex-direction: column; gap: 6px; overflow-y: auto; max-height: 500px; }
+
+.emptyColumn { color: var(--color-text-secondary); font-size: 12px; text-align: center; padding: 20px 0; }
+
+/* Card */
+.card {
+  background: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 10px 12px;
+  cursor: pointer;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+.card:hover { border-color: var(--color-accent); box-shadow: 0 2px 8px rgba(108,99,255,0.15); }
+
+.cardHeader { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 6px; }
+.businessName { font-size: 13px; font-weight: 600; color: var(--color-text-primary); }
+.score { font-size: 16px; font-weight: 700; color: var(--color-accent); }
+
+.cardMeta { display: flex; align-items: center; gap: 6px; margin-bottom: 4px; }
+.contact { font-size: 12px; color: var(--color-text-secondary); }
+.tier { font-size: 10px; padding: 1px 6px; border-radius: 4px; font-weight: 600; text-transform: uppercase; }
+.tier[data-tier="A"] { background: #22c55e33; color: #22c55e; }
+.tier[data-tier="B"] { background: #f59e0b33; color: #f59e0b; }
+.tier[data-tier="C"] { background: #ef444433; color: #ef4444; }
+
+.painSignal { font-size: 11px; color: var(--color-text-secondary); margin-bottom: 6px; }
+.painLabel { color: var(--color-danger); font-weight: 600; }
+
+.cardFooter { display: flex; justify-content: space-between; align-items: center; }
+.source { font-size: 11px; color: var(--color-text-secondary); }
+.lastUpdate { font-size: 10px; color: var(--color-text-secondary); }
